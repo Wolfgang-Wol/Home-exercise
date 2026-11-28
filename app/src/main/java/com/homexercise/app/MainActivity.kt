@@ -102,7 +102,7 @@ fun HomexerciseApp(vm: AppViewModel = viewModel()) {
                             progress = vm.progress,
                             readiness = vm.readiness,
                             plan = vm.todayPlan(),
-                            onReadiness = vm::setReadiness,
+                            onReadiness = vm::updateReadiness,
                             onTrainAnyway = vm::trainAnyway,
                             onStart = vm::start,
                         )
