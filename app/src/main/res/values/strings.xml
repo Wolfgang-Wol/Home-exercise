@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Homexercise</string>
+    <color name="ground">#F4F4EF</color>
+    <color name="ink">#121417</color>
+    <color name="lime">#C6F432</color>
+</resources>
