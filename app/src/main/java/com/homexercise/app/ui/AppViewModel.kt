@@ -50,7 +50,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         store.saveProgress(progress)
     }
 
-    fun setReadiness(r: Readiness) {
+        fun updateReadiness(r: Readiness) {
         readiness = r
         store.saveReadiness(LocalDate.now(), r)
     }
